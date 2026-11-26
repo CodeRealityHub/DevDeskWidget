@@ -1,4 +1,4 @@
-# DevDesk — Developer Command Center
+# 💻 DevDesk — Developer Command Center
 
 **Your developer workspace, right on your Android home screen!**
 
